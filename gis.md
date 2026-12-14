@@ -16,6 +16,6 @@ A majority of my work at [University of Wisconsin-Division of Extension] has bee
 [yield data cleaning]: http://familyfarmsgroup.com/three-errors-watch-yield-data/
 [experimental design]: http://familyfarmsgroup.com/gis-data/
 [Cranberry Virtual Brown Bag Lunch Series]: https://www.youtube.com/playlist?list=PLWYkTfJ_LDJYBX6B-3sfQ4PDkRcxsarKg
-[Cranberry School Proceedings]: 
-[Zoom link]: https://uwextension.zoom.us/my/cranberry.allison
+<!--[Cranberry School Proceedings]: minds@uw link to come-->
+<!--[Zoom link]: https://uwextension.zoom.us/my/cranberry.allison-->
 
