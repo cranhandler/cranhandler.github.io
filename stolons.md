@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Cranberry Stolons
+title: Stolons
 permalink: /Stolons/
 ---
 My goal with this "shop" is to give hobbyists and gardeners access to native North American cranberry vines. Grow them and propagate them as heirloom varieties, to keep diversity in the species. 
