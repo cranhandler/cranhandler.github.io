@@ -1,6 +1,6 @@
 ---
 layout: page
-title: GIS
+title: Agronomy
 permalink: /agronomy
 ---
 My family farm upbringing guided my problem-solving drive to precision agriculture. From my BS in Biological Systems and Agricultural Engineering at the [University of Minnesota][] to my MS in Biological Systems Engineering at the [University of Nebraska][] under [Slava Adamchuk][], I have attempted to understand spatial variability in soils to produce better crop yields with less waste. 
