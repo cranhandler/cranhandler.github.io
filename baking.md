@@ -1,8 +1,9 @@
 ---
 layout: page
 title: Baking
-permalink: /baking/
+nav: false
 ---
+
 
 Until I make time to flesh out this tab, get to know [Ciril Hitz][].
 
