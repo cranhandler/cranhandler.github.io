@@ -1,4 +1,8 @@
-
+---
+layout: page
+title: Cranberry Stolons
+permalink: /Stolons/
+---
 
 <script async
   src="https://js.stripe.com/v3/buy-button.js">
