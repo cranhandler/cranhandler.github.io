@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Mazurka
-permalink: /mazurka
+nav: false
 ---
 
 A few sources for Polish dance and song.
