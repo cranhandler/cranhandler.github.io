@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Waltzing
-permalink: /waltzing/
+nav: false
 ---
 
 ## Allison's Future Workshops
