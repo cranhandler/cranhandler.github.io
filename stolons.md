@@ -13,7 +13,7 @@ The mother plants have been grown since 1939 in northern Wisconsin. All of these
 - Searles have a round, large, fleshy fruit with good keeping quality. This uniform producer ripens late and, before the USDA breeding program, was grown on the most acres in WI. 
 
 The Stripe shop format gives you a cart with 1 order each of the 3 varieties. If you only want one variety, use the - to remove the others from your cart.I receive orders all year 'round, but I will only ship on Mondays in May and in July to align with the growing cycle of the vines. You will receive an email a week before your vines are clipped and shipped. Vines will ship with moist paper towel. If you live far from Wisconsin, please choose the faster shipping method so your vines do not wait in the postal system over the weekend. 
-![stolonsToShip](/img/stolons.png)
+
 
 <script async
   src="https://js.stripe.com/v3/buy-button.js">
@@ -26,3 +26,6 @@ The Stripe shop format gives you a cart with 1 order each of the 3 varieties. If
 </stripe-buy-button>
 
 I have shipped vines using https://www.etsy.com/shop/cranhandler since 2020, but prefer to move away from Etsy as a platform. You can still check my reviews there! If you have hiccups with the Stripe checkout process, please let me know by email. 
+
+
+![stolonsToShip](/img/stolons.png)
