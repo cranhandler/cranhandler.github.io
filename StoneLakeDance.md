@@ -3,14 +3,14 @@ layout: page
 title: Stone Lake Second Saturday Dances
 permalink: /StoneLakeDance/
 ---
-Every Second Saturday we dance! Barn dances and contra dances, at the [Stone Lake Lion's Hall][]. 
+Every Second Saturday we dance! Barn dances and contra dances, at the ~~[Stone Lake Lion's Hall][].~~ Update 2026-12-13: [Spooner Elementary School]
 
 
 the Second Saturday of each month
 
-Stone Lake Lion's Hall
+~~Stone Lake Lion's Hall~~
 
-Intersection of [Main & Frost Streets][], Stone Lake WI 54876
+~~Intersection of [Main & Frost Streets][], Stone Lake WI 54876~~ Spooner Elementary School Gym, [1821 Scribner St Spooner]
 
 6:45 Lesson
 
@@ -29,6 +29,8 @@ Send an email to this website's url @gmail.com to receive an email 1 day before 
 
 {% include youtube.html id="4x9SIhDIWxE" %}
 
+[Spooner Elementary School]: https://plus.codes/86QCR4P6+X4
+[1821 Scribner St Spooner]: https://plus.codes/86QCR4P6+X4
 [Stone Lake Lion's Hall]: https://plus.codes/86QCRFW6+5J6
 [Main & Frost Streets]: https://plus.codes/86QCRFW6+5J6
 [Annie and the Oakleys]: https://www.facebook.com/annieandtheoakleys
