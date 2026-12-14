@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Stone Lake Second Saturday Dances
+title: Second Saturday Dances
 permalink: /StoneLakeDance/
 ---
 Every Second Saturday we dance! Barn dances and contra dances, at the ~~[Stone Lake Lion's Hall][].~~ Update 2026-12-13: [Spooner Elementary School]
